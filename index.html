@@ -4,9 +4,20 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
-<meta name="description" content="PT Fajar Berdikari Makmur — Technical Pump Vacuum-Blower, Panel Control-Distribusi ATS-AMF & General Supplier. Divisi Fabrikasi: fabrikasi & erection gerbang dan pagar besi." />
-<link rel="icon" href="data:," />
-<title>PT Fajar Berdikari Makmur — Pump, Panel ATS-AMF, Fabrikasi & General Supplier</title>
+<meta name="description" content="PT Fajar Berdikari Makmur di Cibitung, Kabupaten Bekasi: jasa vacuum pump-blower, panel ATS-AMF, fabrikasi gerbang dan pagar besi, serta general supplier." />
+<meta name="theme-color" content="#04101f" />
+<link rel="canonical" href="https://fajarfbm.my.id/" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="id_ID" />
+<meta property="og:site_name" content="PT Fajar Berdikari Makmur" />
+<meta property="og:title" content="Vacuum Pump, Panel ATS-AMF & Fabrikasi Besi di Bekasi" />
+<meta property="og:description" content="PT Fajar Berdikari Makmur berbasis di Cibitung, Kabupaten Bekasi. Konsultasi, survei, dan penawaran tertulis untuk kebutuhan teknis industri dan gedung." />
+<meta property="og:url" content="https://fajarfbm.my.id/" />
+<meta property="og:image" content="https://fajarfbm.my.id/images/hero-kompresor.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"PT Fajar Berdikari Makmur","url":"https://fajarfbm.my.id/","logo":"https://fajarfbm.my.id/images/logo.png","image":"https://fajarfbm.my.id/images/hero-kompresor.jpg","telephone":"+62-813-3025-4728","email":"fbm.fajarberdikarimakmur@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Puri Mahkota Muktiwari Blok GG1 No. 01","addressLocality":"Cibitung","addressRegion":"Jawa Barat","addressCountry":"ID"}}</script>
+<link rel="icon" type="image/png" href="images/logo.png" />
+<title>Vacuum Pump, Panel ATS-AMF & Fabrikasi Besi di Bekasi | PT Fajar Berdikari Makmur</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -38,7 +49,7 @@
   .display{font-family:"Anton","Barlow Condensed",sans-serif;font-weight:400;letter-spacing:.015em;text-transform:uppercase}
   .cond{font-family:"Barlow Condensed","Barlow",sans-serif}
   .wrap{width:min(1220px,100% - 44px);margin-inline:auto}
-  section{padding:72px 0;position:relative}
+  section{padding:72px 0;position:relative;scroll-margin-top:88px}
   ::selection{background:var(--yellow);color:#0c1d31}
   :focus-visible{outline:3px solid var(--yellow);outline-offset:2px;border-radius:4px}
 
@@ -79,6 +90,14 @@
   .brand-text span{display:block;font-size:.72rem;color:#a9c6e2;letter-spacing:.16em;
     text-transform:uppercase;margin-top:4px;font-weight:600}
   .nav{display:flex;gap:2px}
+  .menu-btn{display:none;background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:10px;min-width:48px;min-height:48px;font-size:1.35rem;cursor:pointer}
+  .gallery-filters{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px}
+  .gallery-filters button{background:rgba(255,255,255,.08);color:#dcebf9;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:10px 16px;font:inherit;font-weight:700;cursor:pointer;min-height:44px}
+  .gallery-filters button[aria-pressed="true"]{background:var(--yellow);color:#0c1d31;border-color:var(--yellow)}
+  .field-error{color:#b3121f;font-weight:700;font-size:.92rem;margin-top:6px}
+  .lightbox{position:fixed;inset:0;z-index:120;background:rgba(2,10,21,.94);display:none;place-items:center;padding:22px}
+  .lightbox.open{display:grid}.lightbox img{max-width:min(1100px,100%);max-height:84vh;object-fit:contain;border-radius:14px}
+  .lightbox button{position:absolute;top:18px;right:18px;min-width:48px;min-height:48px;border-radius:999px;border:0;background:var(--yellow);font-size:1.4rem;cursor:pointer}
   .nav a{color:#dcebf9;text-decoration:none;font-weight:600;font-size:.96rem;
     padding:10px 13px;border-radius:9px;min-height:44px;display:inline-flex;align-items:center;
     position:relative;transition:color .15s ease,background .15s ease}
@@ -433,7 +452,7 @@
 
   /* ---------- Tombol WA melayang ---------- */
   .wa-float{
-    position:fixed;right:20px;z-index:70;
+    position:fixed;left:20px;z-index:70;
     bottom:calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
     display:inline-flex;align-items:center;gap:0;background:var(--wa);color:#fff;
     text-decoration:none;font-weight:800;border-radius:999px;padding:15px;
@@ -472,7 +491,9 @@
     .hero-sub{margin:18px 0 24px}
     .hero-fields{margin-top:32px}
     .js .reveal.from-left,.js .reveal.from-right{transform:translateY(30px)}
-    .nav{display:none}
+    .menu-btn{display:block}
+    .nav{display:none;position:absolute;top:100%;left:17px;right:17px;flex-direction:column;background:#04101f;border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:10px;box-shadow:var(--shadow)}
+    .nav.open{display:flex}.nav a{min-height:48px}
     .about-grid,.fab-grid,.contact-grid,.faq-grid{grid-template-columns:1fr;gap:42px}
     .faq-side{position:static}
     .service.s1,.service.s2,.service.s3,.service.s4{grid-column:span 6}
@@ -520,14 +541,16 @@
     .step::before{right:0}
     .step p{max-width:none}
     .why-list{grid-template-columns:1fr}
-    .gallery-grid{grid-template-columns:1fr}
-    .work-card,.work-card.featured,.work-card.wide,.work-card.tall,.work-card.half,.work-card:last-child{
-      grid-column:span 1;aspect-ratio:4/3.7;min-height:0}
-    .work-card.featured{aspect-ratio:4/4.4}
+    .gallery-grid{grid-template-columns:1fr 1fr;gap:12px}
+    .work-card,.work-card.wide,.work-card.tall,.work-card.half,.work-card:last-child{
+      grid-column:span 2;aspect-ratio:4/3.7;min-height:0}
+    .work-card.extra-photo{grid-column:span 1;aspect-ratio:3/3.4}
+    .work-card.extra-photo figcaption{padding:44px 12px 12px}.work-card.extra-photo figcaption b{font-size:1rem}.work-card.extra-photo figcaption span{display:none}
+    .work-card.featured{grid-column:span 2;aspect-ratio:4/4.4}
     .form-actions{grid-template-columns:1fr}
     .form-card{padding:30px 22px 26px}
     .fact-card{padding:30px 24px}
-    .wa-float{right:16px;padding:14px}
+    .wa-float{left:16px;padding:14px}
   }
 </style>
 </head>
@@ -544,7 +567,8 @@
         <span>Pump · Panel ATS-AMF · Fabrikasi</span>
       </span>
     </a>
-    <nav class="nav" aria-label="Navigasi utama">
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="nav" id="mainNav" aria-label="Navigasi utama">
       <a href="#tentang">Tentang</a>
       <a href="#layanan">Layanan</a>
       <a href="#fabrikasi">Fabrikasi</a>
@@ -577,7 +601,7 @@
         <span class="line outline">&amp; Fabrikasi Baja</span>
       </h1>
       <p class="hero-sub">
-        PT Fajar Berdikari Makmur melayani kebutuhan teknis industri dan gedung — dari pompa,
+        PT Fajar Berdikari Makmur berbasis di Cibitung, Kabupaten Bekasi, melayani kebutuhan teknis industri dan gedung — dari pompa,
         vacuum, dan blower, panel control dan distribusi ATS-AMF, sampai fabrikasi dan erection
         gerbang serta pagar besi melalui Divisi Fabrikasi.
       </p>
@@ -652,7 +676,7 @@
             <dd>Fabrikasi</dd>
           </div>
           <div>
-            <dt>Personil</dt>
+            <dt>Personel</dt>
             <dd>Fajar</dd>
           </div>
           <div>
@@ -692,7 +716,7 @@
             <li>Penyesuaian instalasi dan pemipaan pendukung</li>
             <li>Pemeriksaan kondisi dan tindak lanjut teknis</li>
           </ul>
-          <a class="ask" href="https://wa.me/6281330254728?text=Halo%20PT%20Fajar%20Berdikari%20Makmur%2C%20saya%20ingin%20bertanya%20tentang%20layanan%20Pump%20Vacuum-Blower." target="_blank" rel="noopener">Tanya layanan ini <span class="arr" aria-hidden="true">→</span></a>
+          <a class="ask" href="https://wa.me/6281330254728?text=Halo%20PT%20Fajar%20Berdikari%20Makmur%2C%20saya%20ingin%20konsultasi%20vacuum%20pump.%20Lokasi%20pekerjaan%3A%20...%20Kondisi%2Fkebutuhan%20unit%3A%20..." target="_blank" rel="noopener">Tanya layanan ini <span class="arr" aria-hidden="true">→</span></a>
         </article>
 
         <article class="service s2 reveal d1">
@@ -705,10 +729,10 @@
           <ul>
             <li>Panel control untuk kebutuhan operasional peralatan</li>
             <li>Panel distribusi daya gedung dan industri</li>
-            <li>Sistem ATS-AMF (Automatic Transfer / Main Failure)</li>
+            <li>Sistem ATS-AMF untuk peralihan sumber daya</li>
             <li>Penataan komponen dan pengkabelan yang rapi dan terlabel</li>
           </ul>
-          <a class="ask" href="https://wa.me/6281330254728?text=Halo%20PT%20Fajar%20Berdikari%20Makmur%2C%20saya%20ingin%20bertanya%20tentang%20Panel%20Control%20dan%20Distribusi%20ATS-AMF." target="_blank" rel="noopener">Tanya layanan ini <span class="arr" aria-hidden="true">→</span></a>
+          <a class="ask" href="https://wa.me/6281330254728?text=Halo%20PT%20Fajar%20Berdikari%20Makmur%2C%20saya%20ingin%20konsultasi%20panel%20ATS-AMF.%20Lokasi%3A%20...%20Kebutuhan%20daya%3A%20...%20Kondisi%20panel%3A%20..." target="_blank" rel="noopener">Tanya layanan ini <span class="arr" aria-hidden="true">→</span></a>
         </article>
 
         <article class="service s3 reveal">
@@ -740,7 +764,7 @@
             <li>Bahan finishing: dempul besi, cat primer, dan cat utama</li>
             <li>Komponen teknis lain sesuai kebutuhan pekerjaan</li>
           </ul>
-          <a class="ask" href="https://wa.me/6281330254728?text=Halo%20PT%20Fajar%20Berdikari%20Makmur%2C%20saya%20ingin%20bertanya%20tentang%20pengadaan%20material%20dan%20komponen%20teknis." target="_blank" rel="noopener">Tanya layanan ini <span class="arr" aria-hidden="true">→</span></a>
+          <a class="ask" href="https://wa.me/6281330254728?text=Halo%20PT%20Fajar%20Berdikari%20Makmur%2C%20saya%20ingin%20meminta%20penawaran%20material%2Fkomponen%20teknis.%20Lokasi%3A%20...%20Kebutuhan%3A%20..." target="_blank" rel="noopener">Tanya layanan ini <span class="arr" aria-hidden="true">→</span></a>
         </article>
       </div>
     </div>
@@ -820,7 +844,7 @@
       </div>
       <div class="why-list">
         <div class="why reveal"><span class="no" aria-hidden="true">01</span><div><h3>Empat Bidang Terpadu</h3><p>Pompa dan blower, panel ATS-AMF, fabrikasi, dan pengadaan material dibahas dalam satu pintu — tidak perlu berpindah-pindah vendor.</p></div></div>
-        <div class="why reveal d1"><span class="no" aria-hidden="true">02</span><div><h3>Scope Tertulis Rinci</h3><p>Penawaran merinci bahan utama, komponen aksesori, bahan finishing, dan jasa pengerjaan, sehingga jelas apa yang Anda terima.</p></div></div>
+        <div class="why reveal d1"><span class="no" aria-hidden="true">02</span><div><h3>Lingkup Pekerjaan Tertulis</h3><p>Penawaran merinci bahan utama, komponen aksesori, bahan finishing, dan jasa pengerjaan, sehingga jelas apa yang Anda terima.</p></div></div>
         <div class="why reveal"><span class="no" aria-hidden="true">03</span><div><h3>Fabrikasi + Pemasangan</h3><p>Pembuatan dan erection dikerjakan dalam satu alur, termasuk cutting beton, mobilisasi, dan finishing di lokasi.</p></div></div>
         <div class="why reveal d1"><span class="no" aria-hidden="true">04</span><div><h3>Komunikasi Langsung</h3><p>Berhubungan langsung dengan personil kami, Fajar, melalui WhatsApp dan email untuk konsultasi maupun tindak lanjut.</p></div></div>
       </div>
@@ -834,6 +858,14 @@
         <span class="eyebrow">Contoh Pekerjaan</span>
         <h2>Dokumentasi <span class="hl">pekerjaan</span></h2>
         <p>Pilihan dokumentasi pekerjaan kami — instalasi kompresor dan vacuum pump, panel kontrol dan perpipaan, overhaul dan perawatan unit, erection rangka industri, serta fabrikasi penutup plat bordes.</p>
+      </div>
+      <div class="gallery-filters" aria-label="Filter foto pekerjaan">
+        <button type="button" data-filter="semua" aria-pressed="true">Semua</button>
+        <button type="button" data-filter="vacuum" aria-pressed="false">Vacuum Pump</button>
+        <button type="button" data-filter="panel" aria-pressed="false">Panel</button>
+        <button type="button" data-filter="fabrikasi" aria-pressed="false">Fabrikasi</button>
+        <button type="button" data-filter="workshop" aria-pressed="false">Workshop</button>
+        <button type="button" data-filter="thermal" aria-pressed="false">Pemeriksaan Suhu</button>
       </div>
       <div class="gallery-grid">
         <figure class="work-card featured reveal">
@@ -1292,7 +1324,7 @@
           <figcaption><b>Pemeriksaan Suhu Unit</b><span>Dokumentasi pekerjaan teknis PT Fajar Berdikari Makmur.</span></figcaption>
         </figure>
       </div>
-      <div class="gallery-more"><button class="btn btn-yellow" id="toggle-gallery" type="button" aria-expanded="false">Lihat Semua Foto</button></div>
+      <p style="text-align:center;color:#b9d4ee">Punya kebutuhan serupa? Kirim foto unit atau lokasi melalui WhatsApp.</p><div class="gallery-more"><button class="btn btn-yellow" id="toggle-gallery" type="button" aria-expanded="false">Lihat Semua Foto (77 foto lagi)</button></div>
     </div>
   </section>
 
@@ -1336,7 +1368,7 @@
         <div class="contact-rows">
           <div class="contact-row">
             <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></span>
-            <div><small>Personil</small><b>Fajar</b></div>
+            <div><small>Personel</small><b>Fajar</b></div>
           </div>
           <div class="contact-row">
             <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg></span>
@@ -1348,7 +1380,7 @@
           </div>
           <div class="contact-row">
             <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.8"/></svg></span>
-            <div><small>Alamat Kantor</small><span class="address-text">Puri Mahkota Muktiwari Blok GG1 No. 01, Kecamatan Cibitung, Kabupaten Bekasi, Provinsi Jawa Barat</span></div>
+            <div><small>Alamat Kantor</small><span class="address-text">Puri Mahkota Muktiwari Blok GG1 No. 01, Kecamatan Cibitung, Kabupaten Bekasi, Provinsi Jawa Barat</span><br><a href="https://www.google.com/maps/search/?api=1&query=Puri+Mahkota+Muktiwari+Blok+GG1+No.+01+Cibitung+Kabupaten+Bekasi" target="_blank" rel="noopener">Buka di Maps →</a></div>
           </div>
         </div>
         <a class="btn btn-wa" href="https://wa.me/6281330254728?text=Halo%20PT%20Fajar%20Berdikari%20Makmur%2C%20saya%20ingin%20konsultasi%20kebutuhan%20teknis." target="_blank" rel="noopener">
@@ -1361,16 +1393,17 @@
         <h3>Formulir Permintaan Penawaran</h3>
         <p>Isi singkat kebutuhan Anda. Tombol di bawah akan menyusun pesan dan membukanya di WhatsApp atau email Anda.</p>
         <div class="field">
-          <label for="fNama">Nama Anda</label>
-          <input id="fNama" name="nama" type="text" autocomplete="name" placeholder="cth. Budi Santoso" />
+          <label for="fNama">Nama Anda *</label>
+          <input id="fNama" name="nama" type="text" autocomplete="name" placeholder="cth. Budi Santoso" required />
         </div>
         <div class="field">
-          <label for="fPerusahaan">Perusahaan / Instansi</label>
+          <label for="fPerusahaan">Perusahaan / Instansi (opsional)</label>
           <input id="fPerusahaan" name="perusahaan" type="text" autocomplete="organization" placeholder="cth. PT / gedung / kawasan" />
         </div>
         <div class="field">
           <label for="fLayanan">Jenis Layanan</label>
-          <select id="fLayanan" name="layanan">
+          <select id="fLayanan" name="layanan" required>
+            <option value="">Pilih jenis layanan</option>
             <option>Pump Vacuum-Blower</option>
             <option>Panel Control &amp; Distribusi ATS-AMF</option>
             <option>Fabrikasi &amp; Erection (Gerbang / Pagar)</option>
@@ -1379,12 +1412,12 @@
           </select>
         </div>
         <div class="field">
-          <label for="fLokasi">Lokasi Pekerjaan</label>
-          <input id="fLokasi" name="lokasi" type="text" placeholder="cth. Jakarta Selatan" />
+          <label for="fLokasi">Lokasi Pekerjaan *</label>
+          <input id="fLokasi" name="lokasi" type="text" placeholder="cth. Cibitung, Kabupaten Bekasi" required />
         </div>
         <div class="field">
-          <label for="fKebutuhan">Kebutuhan / Lingkup Pekerjaan</label>
-          <textarea id="fKebutuhan" name="kebutuhan" placeholder="cth. Pembuatan gerbang utama lebar ±9 meter, termasuk roda, rell, kunci, dan finishing cat."></textarea>
+          <label for="fKebutuhan">Kebutuhan / Lingkup Pekerjaan *</label>
+          <textarea id="fKebutuhan" name="kebutuhan" required placeholder="cth. Pembuatan gerbang utama lebar ±9 meter, termasuk roda, rell, kunci, dan finishing cat."></textarea>
         </div>
         <div class="form-actions">
           <button type="submit" class="btn btn-wa">
@@ -1396,7 +1429,7 @@
             Kirim via Email
           </button>
         </div>
-        <p class="form-note">Pesan tersusun otomatis dari isian Anda — periksa kembali sebelum mengirim.</p>
+        <p class="form-note">Foto unit atau lokasi dapat dilampirkan setelah WhatsApp terbuka. Periksa kembali pesan sebelum mengirim.</p>
       </form>
     </div>
   </section>
@@ -1423,7 +1456,7 @@
     </div>
     <div class="copyright">
       <span>© 2026 Selamet Efendi. Seluruh hak cipta web dilindungi oleh Selamet Efendi.</span>
-      <span>Fajar · +62 813-3025-4728</span>
+      <span>Fajar · +62 813-3025-4728 · <a href="privasi.html" style="color:#cfe6fa">Kebijakan Privasi</a></span>
     </div>
   </div>
 </footer>
@@ -1482,6 +1515,38 @@
     });
   }
 
+
+  var menuBtn=document.getElementById('menuBtn'), mainNav=document.getElementById('mainNav');
+  if(menuBtn&&mainNav){menuBtn.addEventListener('click',function(){var open=mainNav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.setAttribute('aria-label',open?'Tutup menu':'Buka menu');});
+  mainNav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mainNav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');});});}
+
+  var galleryOpen=false, galleryFilter='semua';
+  function applyGallery(){
+    document.querySelectorAll('.gallery-grid figure.work-card').forEach(function(fig,i){
+      var tag=(fig.querySelector('.tag')||{}).textContent||'';
+      var match=galleryFilter==='semua'||tag.toLowerCase().indexOf(galleryFilter)>-1||(galleryFilter==='thermal'&&tag.indexOf('Thermal')>-1);
+      fig.hidden=!(match&&(galleryOpen||i<14||galleryFilter!=='semua'));
+    });
+  }
+  var toggleBtn=document.getElementById('toggle-gallery');
+  if(toggleBtn){toggleBtn.addEventListener('click',function(){galleryOpen=!galleryOpen;toggleBtn.setAttribute('aria-expanded',String(galleryOpen));toggleBtn.textContent=galleryOpen?'Tutup Foto Tambahan':'Lihat Semua Foto (77 foto lagi)';applyGallery();});}
+  document.querySelectorAll('.gallery-filters button').forEach(function(btn){btn.addEventListener('click',function(){
+    document.querySelectorAll('.gallery-filters button').forEach(function(b){b.setAttribute('aria-pressed','false');});
+    btn.setAttribute('aria-pressed','true');galleryFilter=btn.getAttribute('data-filter');applyGallery();
+  });});
+  var lightbox=document.createElement('div');lightbox.className='lightbox';lightbox.setAttribute('role','dialog');lightbox.setAttribute('aria-label','Foto pekerjaan ukuran besar');
+  lightbox.innerHTML='<button type="button" aria-label="Tutup foto">×</button><img alt="">';document.body.appendChild(lightbox);
+  lightbox.addEventListener('click',function(){lightbox.classList.remove('open');});
+  document.querySelectorAll('.gallery-grid figure.work-card img').forEach(function(img){img.style.cursor='zoom-in';img.addEventListener('click',function(){var big=lightbox.querySelector('img');big.src=img.src;big.alt=img.alt;lightbox.classList.add('open');});});
+
+  function validateQuote(){
+    var ids=['fNama','fLayanan','fLokasi','fKebutuhan'],first=null;
+    ids.forEach(function(id){var el=document.getElementById(id),err=el.parentElement.querySelector('.field-error');
+      if(!el.value.trim()){if(!err){err=document.createElement('div');err.className='field-error';el.parentElement.appendChild(err);}err.textContent='Bagian ini wajib diisi.';el.setAttribute('aria-invalid','true');if(!first)first=el;}
+      else{if(err)err.remove();el.removeAttribute('aria-invalid');}});
+    if(first){first.focus();return false;}return true;
+  }
+
   /* Formulir permintaan penawaran -> WhatsApp / Email */
   function val(id){ return document.getElementById(id).value.trim(); }
   function buildMessage(){
@@ -1495,11 +1560,12 @@
     return lines.join("\n");
   }
   document.getElementById("quoteForm").addEventListener("submit", function(ev){
-    ev.preventDefault();
+    ev.preventDefault(); if(!validateQuote()) return;
     var url = "https://wa.me/6281330254728?text=" + encodeURIComponent(buildMessage());
     window.open(url, "_blank", "noopener");
   });
   document.getElementById("btnEmail").addEventListener("click", function(){
+    if(!validateQuote()) return;
     var subject = "Permintaan Penawaran — " + val("fLayanan");
     var url = "mailto:fbm.fajarberdikarimakmur@gmail.com"
       + "?subject=" + encodeURIComponent(subject)
@@ -1515,7 +1581,7 @@
 (function(){
   function setText(sel, val){ if(val==null||val==='')return; var el=document.querySelector(sel); if(el) el.textContent=val; }
   fetch('content.json',{cache:'no-cache'}).then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(c){
-    if(c.hero_tag){ var t=document.querySelector('.hero-tag'); if(t) t.innerHTML='<i aria-hidden="true"></i>'+c.hero_tag; }
+    if(c.hero_tag){ var t=document.querySelector('.hero-tag'); if(t) t.textContent=c.hero_tag; }
     var lines=document.querySelectorAll('h1 .line');
     [c.hero_line1,c.hero_line2,c.hero_line3,c.hero_line4].forEach(function(v,i){ if(v&&lines[i]) lines[i].textContent=v; });
     setText('.hero-sub', c.hero_subtitle);
@@ -1545,23 +1611,12 @@
       });
       for(var j=c.gallery.length;j<figs.length;j++){ figs[j].style.display='none'; }
     }
-    var toggleGallery=document.getElementById('toggle-gallery');
-    if(toggleGallery){
-      var allFigs=document.querySelectorAll('.gallery-grid figure.work-card');
-      allFigs.forEach(function(fig,i){ if(i>=14) fig.hidden=true; });
-      toggleGallery.addEventListener('click',function(){
-        var open=toggleGallery.getAttribute('aria-expanded')==='true';
-        allFigs.forEach(function(fig,i){ if(i>=14) fig.hidden=open; });
-        toggleGallery.setAttribute('aria-expanded',String(!open));
-        toggleGallery.textContent=open?'Lihat Semua Foto':'Tutup Foto Tambahan';
-      });
-    }
     if(c.contact){
       var ct=c.contact;
       document.querySelectorAll('.contact-row').forEach(function(row){
         var small=row.querySelector('small'); if(!small)return;
         var label=small.textContent.trim();
-        if(label==='Personil'&&ct.person){ var b=row.querySelector('b'); if(b)b.textContent=ct.person; }
+        if(label==='Personel'&&ct.person){ var b=row.querySelector('b'); if(b)b.textContent=ct.person; }
         if(label==='Alamat Kantor'&&ct.address){ var sp=row.querySelector('.address-text')||row.querySelector('span.todo'); if(sp)sp.textContent=ct.address; }
       });
       if(ct.whatsapp_number){
@@ -1587,7 +1642,7 @@
 })();
 </script>
 
-<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+<script>if(location.hash.indexOf('invite_token')>-1||location.hash.indexOf('recovery_token')>-1||location.hash.indexOf('confirmation_token')>-1){var idw=document.createElement('script');idw.src='https://identity.netlify.com/v1/netlify-identity-widget.js';document.body.appendChild(idw);}</script>
 <script>
   if (window.netlifyIdentity) {
     window.netlifyIdentity.on("init", function(user) {
