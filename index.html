@@ -552,6 +552,27 @@
     .fact-card{padding:30px 24px}
     .wa-float{left:16px;padding:14px}
   }
+
+  /* Transisi antar menu industrial */
+  .section-sweep{position:fixed;inset:0;z-index:95;pointer-events:none;background:linear-gradient(105deg,transparent 0 38%,rgba(255,196,0,.92) 46%,#0c1d31 52%,transparent 62%);transform:translateX(-120%);opacity:0}
+  .section-sweep.run{animation:sweep .62s cubic-bezier(.7,0,.2,1)}
+  @keyframes sweep{0%{transform:translateX(-120%);opacity:0}18%{opacity:1}100%{transform:translateX(120%);opacity:0}}
+  .nav a{transition:color .2s ease,background .2s ease,transform .2s ease}
+  .nav a:active{transform:scale(.97)}
+  @media (max-width:1020px){.nav{opacity:0;transform:translateY(-14px) scale(.985);transform-origin:top right;transition:opacity .28s ease,transform .28s cubic-bezier(.2,.8,.2,1);backdrop-filter:blur(16px)}
+  .nav.open{opacity:1;transform:none}.nav a{animation:menuIn .34s both}.nav a:nth-child(2){animation-delay:.04s}.nav a:nth-child(3){animation-delay:.08s}.nav a:nth-child(4){animation-delay:.12s}.nav a:nth-child(5){animation-delay:.16s}.nav a:nth-child(6){animation-delay:.2s}}
+  @keyframes menuIn{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+  .gallery-grid figure.work-card{transition:opacity .35s ease,transform .35s ease}
+  .gallery-grid.filtering figure.work-card{opacity:.15;transform:scale(.975)}
+  .lightbox img{transform:scale(.94);opacity:0;transition:transform .32s cubic-bezier(.2,.8,.2,1),opacity .25s ease}
+  .lightbox.open img{transform:scale(1);opacity:1}
+  .hero-img{will-change:transform}
+  .hero-fields div{transition:background .25s ease,transform .25s ease,box-shadow .25s ease}
+  .hero-fields div:hover,.hero-fields div:active{transform:translateY(-5px);box-shadow:0 18px 34px rgba(0,0,0,.35)}
+  .wa-float{animation:waPulse 4.5s ease-in-out infinite}
+  .wa-float.hide-near-contact{opacity:0;pointer-events:none;transform:translateY(18px)}
+  @keyframes waPulse{0%,88%,100%{box-shadow:0 16px 36px rgba(0,0,0,.38)}93%{box-shadow:0 16px 36px rgba(0,0,0,.38),0 0 0 12px rgba(18,140,74,.22)}}
+  @media (prefers-reduced-motion:reduce){.section-sweep,.wa-float,.nav a{animation:none!important}.gallery-grid figure.work-card,.lightbox img,.hero-fields div{transition:none!important}}
 </style>
 </head>
 <body>
@@ -1545,6 +1566,24 @@
       if(!el.value.trim()){if(!err){err=document.createElement('div');err.className='field-error';el.parentElement.appendChild(err);}err.textContent='Bagian ini wajib diisi.';el.setAttribute('aria-invalid','true');if(!first)first=el;}
       else{if(err)err.remove();el.removeAttribute('aria-invalid');}});
     if(first){first.focus();return false;}return true;
+  }
+
+
+  var sweep=document.createElement('div');sweep.className='section-sweep';sweep.setAttribute('aria-hidden','true');document.body.appendChild(sweep);
+  document.querySelectorAll('.nav a[href^="#"],footer nav a[href^="#"]').forEach(function(a){
+    a.addEventListener('click',function(){sweep.classList.remove('run');void sweep.offsetWidth;sweep.classList.add('run');});
+  });
+  document.querySelectorAll('.gallery-filters button').forEach(function(btn){
+    btn.addEventListener('click',function(){var grid=document.querySelector('.gallery-grid');grid.classList.add('filtering');setTimeout(function(){grid.classList.remove('filtering');},180);});
+  });
+  var heroImg=document.querySelector('.hero-img'),ticking=false;
+  function heroParallax(){var y=Math.min(window.scrollY,700);heroImg.style.transform='translateY('+(y*.08)+'px) scale(1.04)';ticking=false;}
+  if(heroImg&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    heroParallax();window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(heroParallax);}},{passive:true});
+  }
+  var waFloat=document.querySelector('.wa-float'),contact=document.getElementById('kontak');
+  if(waFloat&&contact&&'IntersectionObserver' in window){
+    new IntersectionObserver(function(entries){waFloat.classList.toggle('hide-near-contact',entries[0].isIntersecting);},{threshold:.12}).observe(contact);
   }
 
   /* Formulir permintaan penawaran -> WhatsApp / Email */
