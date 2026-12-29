@@ -1,0 +1,121 @@
+{
+  "about_heading": "Satu mitra untuk pekerjaan teknis yang saling terhubung",
+  "about_intro": "PT Fajar Berdikari Makmur bergerak di bidang Technical Pump Vacuum-Blower, Panel Control-Distribusi ATS-AMF & General Supplier. Keempat bidang ini kami layani dalam satu pintu, sehingga kebutuhan peralatan, panel listrik, material, dan pekerjaan fabrikasi dapat dibahas dan direncanakan secara terpadu.",
+  "contact": {
+    "address": "Dapat dilengkapi — alamat resmi perusahaan menyusul",
+    "email": "fbm.fajarberdikarimakmur@gmail.com",
+    "person": "Fajar",
+    "whatsapp_display": "+62 813-3025-4728",
+    "whatsapp_number": "6281330254728"
+  },
+  "gallery": [
+    {
+      "caption": "Kompresor, tangki udara, pengering udara, dan panel kontrol dalam satu area instalasi.",
+      "image": "/images/galeri-ruang-kompresor.jpg",
+      "tag": "Kompresor & Panel",
+      "title": "Instalasi Ruang Kompresor"
+    },
+    {
+      "caption": "Unit vacuum pump disiapkan di area mesin produksi sebelum pemasangan.",
+      "image": "/images/galeri-instalasi-vacuum-pabrik.jpg",
+      "tag": "Vacuum Pump",
+      "title": "Instalasi Vacuum Pump Industri"
+    },
+    {
+      "caption": "Pemasangan jalur pipa dan panel kontrol untuk kebutuhan utilitas.",
+      "image": "/images/galeri-panel-perpipaan.jpg",
+      "tag": "Panel & Pipa",
+      "title": "Panel Kontrol & Perpipaan"
+    },
+    {
+      "caption": "Perakitan dan pemasangan rangka baja di area industri.",
+      "image": "/images/galeri-erection-rangka-industri.jpg",
+      "tag": "Fabrikasi & Erection",
+      "title": "Erection Rangka Industri"
+    },
+    {
+      "caption": "Beberapa unit vacuum pump siap untuk kebutuhan instalasi dan penggantian.",
+      "image": "/images/galeri-deretan-vacuum-pump.jpg",
+      "tag": "General Supplier",
+      "title": "Deretan Unit Vacuum Pump"
+    },
+    {
+      "caption": "Unit vacuum pump terpasang pada rangka skid dengan jalur pendukungnya.",
+      "image": "/images/galeri-skid-vacuum-pump.jpg",
+      "tag": "Vacuum Pump",
+      "title": "Skid Vacuum Pump"
+    },
+    {
+      "caption": "Pembongkaran dan pemeriksaan komponen internal vacuum pump.",
+      "image": "/images/galeri-overhaul-vacuum-pump.jpg",
+      "tag": "Overhaul",
+      "title": "Overhaul Vacuum Pump"
+    },
+    {
+      "caption": "Pemeriksaan vacuum pump dengan panel kontrol terpasang di dinding.",
+      "image": "/images/galeri-panel-vacuum-pump.jpg",
+      "tag": "Panel Kontrol",
+      "title": "Panel & Vacuum Pump"
+    },
+    {
+      "caption": "Pemindahan unit vacuum pump menggunakan alat angkat ke posisi tangki.",
+      "image": "/images/galeri-pengangkatan-vacuum-pump.jpg",
+      "tag": "Instalasi",
+      "title": "Pengangkatan Vacuum Pump"
+    },
+    {
+      "caption": "Pengecekan akhir vacuum pump dan panel kontrol sebelum dioperasikan.",
+      "image": "/images/galeri-commissioning-vacuum-pump.jpg",
+      "tag": "Commissioning",
+      "title": "Commissioning Vacuum Pump"
+    },
+    {
+      "caption": "Pemeriksaan filter dan jalur hisap pada unit vacuum pump.",
+      "image": "/images/galeri-perawatan-filter-vacuum.jpg",
+      "tag": "Perawatan",
+      "title": "Perawatan Filter Vacuum Pump"
+    },
+    {
+      "caption": "Hasil fabrikasi penutup plat bordes sebelum pengiriman.",
+      "image": "/images/galeri-3-fabrikasi-plat-bordes.jpg",
+      "tag": "Fabrikasi",
+      "title": "Fabrikasi Penutup Plat Bordes"
+    },
+    {
+      "caption": "Pemasangan penutup plat bordes pada bukaan lantai.",
+      "image": "/images/galeri-5-pemasangan-plat-bordes.jpg",
+      "tag": "Pemasangan",
+      "title": "Pemasangan Penutup Plat Bordes"
+    },
+    {
+      "caption": "Pemeriksaan air dryer dan instalasi pipa pendukungnya.",
+      "image": "/images/galeri-2-pengering-udara.jpg",
+      "tag": "Pemeriksaan Unit",
+      "title": "Pemeriksaan Unit Pengering Udara"
+    }
+  ],
+  "hero_line1": "Solusi teknis",
+  "hero_line2": "Pompa,",
+  "hero_line3": "Panel Listrik",
+  "hero_line4": "& Fabrikasi Baja",
+  "hero_subtitle": "PT Fajar Berdikari Makmur melayani kebutuhan teknis industri dan gedung — dari pompa, vacuum, dan blower, panel control dan distribusi ATS-AMF, sampai fabrikasi dan erection gerbang serta pagar besi melalui Divisi Fabrikasi.",
+  "hero_tag": "Technical Pump Vacuum-Blower, Panel Control-Distribusi ATS-AMF & General Supplier",
+  "services": [
+    {
+      "description": "Layanan teknis untuk kebutuhan pompa, vacuum, dan blower pada instalasi industri dan gedung.",
+      "title": "Pump Vacuum-Blower"
+    },
+    {
+      "description": "Perakitan panel control dan panel distribusi, termasuk sistem ATS-AMF untuk peralihan sumber daya secara otomatis.",
+      "title": "Panel Control & Distribusi ATS-AMF"
+    },
+    {
+      "description": "Divisi Fabrikasi mengerjakan pembuatan dan pemasangan konstruksi besi, dari gerbang utama sampai pagar keliling.",
+      "title": "Fabrikasi & Erection"
+    },
+    {
+      "description": "Pengadaan material dan komponen teknis untuk mendukung pekerjaan instalasi, fabrikasi, dan perawatan.",
+      "title": "General Supplier"
+    }
+  ]
+}
